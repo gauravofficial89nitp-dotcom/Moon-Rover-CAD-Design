@@ -47,15 +47,7 @@ The design focuses on **lightweight structure, terrain mobility, and mechanical 
 
 ---
 
-## 📷 Project Preview
 
-*(Add screenshots of the rover model here)*
-
-Example:
-
-![Moon Rover Model](images/moon_rover.png)
-
----
 
 ## 👨‍💻 Author
 
